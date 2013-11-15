@@ -7,7 +7,8 @@ _Features_
   * Users have granular levels of privacy
   * Initial Signup Form Content
     * _Required_: First Name, Last Name, Email Address, Password, Confirm Password, Agree to Terms of Use (?)
-    * _Optional_: Facebook Login, Twitter Login, Google Login, Reddit Login, Verified User
+    * _Optional_: Facebook Login, Twitter Login, Google Login, Reddit Login
+  * Option to sign up as a verified user.  Reference [closed issue](https://github.com/opengovfoundation/madison/issues/2)
   * Complete your profile now / later?
   * See [closed issue](https://github.com/opengovfoundation/madison/issues/1) for references to good form examples
   * Signup Process Overview
@@ -16,6 +17,5 @@ _Features_
     * User taken to their profile page ( which includes progress bar and call to fill out rest of profile )
     * User is shown first-time tutorial
 1. Verification System
-
-
 1. Notification System
+  * Reference [closed issue](https://github.com/opengovfoundation/madison/issues/3)
