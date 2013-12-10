@@ -12,7 +12,25 @@ How it’s currently being done ( development ):
 
 Next steps:
 
-1.  Host dependencies locally ( loaded by embed.js ):
+1.  Host dependencies locally ( loaded by embed.js ) ( Assets included at bottom of page ).
+
+1.  
+
+Questions: 
+
+1.  How exactly is annotator-frame built?  Is this an annotator call or is this HTML built and injected?
+
+1.  Assuming I load the necessary assets, can I change the `<body ng-app=”h”>` tag at localhost:5000 to a `<div ng-app=”h”>` tag and copy the HTML into a local template?
+
+1.  Is there a way to restrict H to only a particular element on the page?  I only want the user being able to annotate the bill presented, not the whole page.
+
+1.  What is the difference between guest.js and host.js?
+
+Notes:
+What cross-domain calls should I be removing?
+
+
+Embed Assets:
 ```
 http://localhost:5000/assets/lib/d3.js
 http://localhost:5000/assets/lib/jquery-1.10.2.js
@@ -50,17 +68,7 @@ http://localhost:5000/assets/js/guest.js
 http://localhost:5000/assets/js/host.js
 http://localhost:5000/assets/css/inject.css
 ```
-1.  
 
-Questions: 
-
-1.  How exactly is annotator-frame built?  Is this an annotator call or is this HTML built and injected?
-
-1.  Assuming I load the necessary assets, can I change the `<body ng-app=”h”>` tag at localhost:5000 to a `<div ng-app=”h”>` tag and copy the HTML into a local template?
-
-1.  Is there a way to restrict H to only a particular element on the page?  I only want the user being able to annotate the bill presented, not the whole page.
-
-1.  What is the difference between guest.js and host.js?
-
-Notes:
-What cross-domain calls should I be removing?
+Iframe'd Assets:
+```
+```
