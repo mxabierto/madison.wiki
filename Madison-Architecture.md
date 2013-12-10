@@ -27,4 +27,4 @@ We will soon be integrating [AngularJS](http://angularjs.org/) as well as our fr
 
 ## 3rd-Party Integrations
 
-Madison is being integrated with [Hypothes.is] to use it's annotation system.  We are working very closely with their team as one of the first test cases of Hypothes.is.
+Madison is being integrated with [Hypothes.is](http://hypothes.is/) to use it's annotation system.  We are working very closely with their team as one of the first test cases of Hypothes.is.
