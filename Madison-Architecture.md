@@ -1,5 +1,5 @@
 ## Core Stack
-* PHP ( __what is minimum version?__ )
+* PHP ( _what is minimum version?_ )
 * MySQL
 * Linux
-* Apache ( __could we run right now with another web server like nginx?__ )
+* Apache ( _could we run right now with another web server like nginx?_ )
