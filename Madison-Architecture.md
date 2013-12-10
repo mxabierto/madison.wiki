@@ -47,7 +47,20 @@ Madison is being integrated with [Hypothes.is](http://hypothes.is/) to use it's 
 * bootstrap/ // Laravel bootstrap files ( Do not edit )
 
 * app/ // Madison application files
-
+  * storage/ // Caching storage directory ( must be writable by apache / webserver )
+  * tests/ // Tests directory
+  * start/ // Laravel start directory - not used explicitly
+  * lang/ // Laravel language helpers - not used explicitly
+  * database/ // Database migrations, seeds, and - sqlite files ( not currently used )
+  * commands/ // Laravel commands - not currently used
+  * models/  // Models directory
+  * views/ // Views directory
+  * controllers/  // Controllers directory
+  * config/ // Application configs
+  * routes.php // Routes
+  * filters.php // Application & Route filters
+  
+  
 * vendor/ // 3rd-party libraries loaded via Composer
 
 * server.php // Laravel server file ( Do not edit )
@@ -55,4 +68,6 @@ Madison is being integrated with [Hypothes.is](http://hypothes.is/) to use it's 
 * phpunit.xml // PHPUnit testing configuration ( not currently used )
 
 * composer.json // Composer packages configuration
+
+* artisan // Laravel's command line utility
 ```
