@@ -1,4 +1,4 @@
-How it’s currently being done ( development ):
+## How it’s currently being done ( development ):
 
 1.  Build extension front-end code and copy files to Madison assets directory
 1.  Include embed.js on the bill pages
@@ -10,7 +10,9 @@ How it’s currently being done ( development ):
 	- Embed.js checks for window.annotator and loads the assets if not found
 	- guest.js builds annotator-frame and adds iframe’d app
 
-Next steps:
+* * *
+
+## Next steps:
 
 1.  Host embed.js assets locally ( Assets included at bottom of page ).
 1.  Host iframe'd assets locally ( Assets included at bottom of page ).
@@ -23,7 +25,9 @@ Next steps:
   * Users must be logged in to load H in the first place
 1.  Restrict users to only editing the bill content
 
-Questions: 
+* * *
+
+## Questions: 
 
 1.  How exactly is annotator-frame built?  Is this an annotator call or is this HTML built and injected?
 1.  Assuming I load the necessary assets, can I change the `<body ng-app=”h”>` tag at localhost:5000 to a `<div ng-app=”h”>` tag and copy the HTML into a local template?
@@ -31,7 +35,7 @@ Questions:
 1.  What is the difference between guest.js and host.js?
 1.  What cross-domain calls should I be removing?
 
-Embed Assets:
+###Embed Assets:
 ```
 http://localhost:5000/assets/lib/d3.js
 http://localhost:5000/assets/lib/jquery-1.10.2.js
