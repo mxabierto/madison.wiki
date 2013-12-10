@@ -18,3 +18,13 @@ Included with Laravel is [Composer](http://getcomposer.org/) that makes it very 
 "illuminate/remote": "4.1.*@dev", // Remote package for deployments
 "anahkiasen/rocketeer": "dev-master" // Rocketeer package for deployments ( similar to Capistrano )
 ```
+
+## Front-end Tools
+
+Madison also uses a few front-end frameworks and tools.  We use [Compass](http://compass-style.org/) to handle our web assets, including [Bootstrap](http://getbootstrap.com/).  
+
+We will soon be integrating [AngularJS](http://angularjs.org/) as well as our front-end MVC JS framework.
+
+## 3rd-Party Integrations
+
+Madison is being integrated with [Hypothes.is] to use it's annotation system.  We are working very closely with their team as one of the first test cases of Hypothes.is.
