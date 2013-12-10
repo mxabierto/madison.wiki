@@ -1,8 +1,8 @@
 How it’s currently being done ( development ):
 
 1.  Build extension front-end code and copy files to Madison assets directory
-2.  Include embed.js on the bill pages
-3.  Run H locally at localhost:5000 and ensure Elasticsearch running
+1.  Include embed.js on the bill pages
+1.  Run H locally at localhost:5000 and ensure Elasticsearch running
   * All annotations are stored in Elasticsearch as JSON objects
   * You can take a look at the API description at localhost:5000/api ( or api.hypothes.is )
 
@@ -11,14 +11,53 @@ How it’s currently being done ( development ):
 
 Next steps:
 
+1.  Host dependencies locally ( loaded by embed.js ):
+```
+http://localhost:5000/assets/lib/d3.js
+http://localhost:5000/assets/lib/jquery-1.10.2.js
+http://localhost:5000/assets/lib/jquery.scrollintoview.js
+http://localhost:5000/assets/lib/jquery.ui.widget.js
+http://localhost:5000/assets/lib/jquery.ui.autocomplete.js
+http://localhost:5000/assets/lib/jquery.ui.core.js
+http://localhost:5000/assets/lib/jquery.ui.widget.js
+http://localhost:5000/assets/lib/jquery.ui.menu.js
+http://localhost:5000/assets/lib/jquery.ui.position.js
+http://localhost:5000/assets/lib/jquery-ui-smoothness.css
+http://localhost:5000/assets/lib/jquery.ui.effect.js
+http://localhost:5000/assets/lib/jquery.ui.effect-blind.js
+http://localhost:5000/assets/lib/jquery.ui.effect-highlight.js
+http://localhost:5000/assets/lib/jquery.ui.effect-forecolor-highlight.js
+http://localhost:5000/assets/lib/jschannel.js
+http://localhost:5000/assets/lib/gettext.js
+http://localhost:5000/assets/locale/data.js // What role does this play?
+http://localhost:5000/assets/lib/annotator.js
+http://localhost:5000/assets/js/plugin/bridge.js
+http://localhost:5000/assets/lib/annotator.document.js
+http://localhost:5000/assets/js/plugin/heatmap.js
+http://localhost:5000/assets/lib/annotator.texthighlights.js
+http://localhost:5000/assets/js/dom_text_mapper.js
+http://localhost:5000/assets/lib/annotator.domtextmapper.js
+http://localhost:5000/assets/lib/annotator.textanchors.js
+http://localhost:5000/assets/lib/diff_match_patch_uncompressed.js
+http://localhost:5000/assets/js/text_match_engines.js
+http://localhost:5000/assets/js/dom_text_matcher.js
+http://localhost:5000/assets/lib/annotator.fuzzytextanchors.js
+http://localhost:5000/assets/js/page_text_mapper_core.js
+http://localhost:5000/assets/lib/annotator.pdf.js
+http://localhost:5000/assets/js/plugin/toolbar.js
+http://localhost:5000/assets/js/guest.js
+http://localhost:5000/assets/js/host.js
+http://localhost:5000/assets/css/inject.css
+```
+1.  
+
+Questions: 
+
 1.  How exactly is annotator-frame built?  Is this an annotator call or is this HTML built and injected?
 
-2.  Assuming I load the necessary assets, can I change the `<body ng-app=”h”>` tag at localhost:5000 to a `<div ng-app=”h”>` tag and copy the HTML into a local template?
+1.  Assuming I load the necessary assets, can I change the `<body ng-app=”h”>` tag at localhost:5000 to a `<div ng-app=”h”>` tag and copy the HTML into a local template?
 
-3.  Is there a way to restrict H to only a particular element on the page?  I only want the user being able to annotate the bill presented, not the whole page.
-
-4.  Integrate Madison user system with H app.
-
+1.  Is there a way to restrict H to only a particular element on the page?  I only want the user being able to annotate the bill presented, not the whole page.
 
 Notes:
 What cross-domain calls should I be removing?
