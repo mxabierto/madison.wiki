@@ -14,6 +14,8 @@ Next steps:
 
 1.  Host embed.js assets locally ( Assets included at bottom of page ).
 1.  Host iframe'd assets locally ( Assets included at bottom of page ).
+1.  Copy body HTML from localhost:5000/app into local template
+  * Convert the body tag to a div tag
 
 Questions: 
 
