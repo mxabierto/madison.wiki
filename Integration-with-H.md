@@ -1,4 +1,4 @@
-How it’s currently being done:
+How it’s currently being done ( development ):
 
 1.  Build extension front-end code and copy files to Madison assets directory
 2.  Include embed.js on the bill pages
