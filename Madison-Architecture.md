@@ -32,6 +32,17 @@ Madison is being integrated with [Hypothes.is](http://hypothes.is/) to use it's 
 ## Project Layout
 ```
 * public/ // The web root and public files directory
+  * img/ //images
+  * css/ //stylesheets
+  * sass/ //SCSS files ( compiled to css/ directory )
+  * js/ // Javascript files
+  * packages/ // ( What is this? )
+  * vendor/ //3rd party libraries
+    * bootstrap // Bootstrap from Twitter
+    * jquery // jQuery libraries
+    * h // Hypothes.is front-end files
+  * index.php //Laravel's index file
+  * config.rb // Compass configuration file
 * bootstrap/ // Laravel bootstrap files ( Do not edit )
 * app/ // Madison application files
 * vendor/ // 3rd-party libraries loaded via Composer
