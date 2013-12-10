@@ -20,6 +20,7 @@
   * Convert the body tag to a div tag
 1.  Create annotator-frame ( ?? )
 1.  Set the API location using `<link rel="service" type="application/annotatorsvc+json" href="http://localhost:5000/api//">`
+  * Is that how the app find the API?
 1.  Create API endpoints in Madison
 1.  Integrate User system ( ?? )
   * Users must be logged in to load H in the first place
