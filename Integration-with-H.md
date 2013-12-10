@@ -60,5 +60,7 @@ Questions:
 
 1.  Is there a way to restrict H to only a particular element on the page?  I only want the user being able to annotate the bill presented, not the whole page.
 
+1.  What is the difference between guest.js and host.js?
+
 Notes:
 What cross-domain calls should I be removing?
