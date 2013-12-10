@@ -21,7 +21,7 @@ Included with Laravel is [Composer](http://getcomposer.org/) that makes it very 
 
 ## Front-end Tools
 
-Madison also uses a few front-end frameworks and tools.  We use [Compass](http://compass-style.org/) to handle our web assets, including [Bootstrap](http://getbootstrap.com/).  
+Madison also uses a few front-end frameworks and tools.  We use [Compass](http://compass-style.org/) to handle our web assets, and also rely heavily on [Bootstrap](http://getbootstrap.com/) and [jQuery](http://jquery.com/). 
 
 We will soon be integrating [AngularJS](http://angularjs.org/) as well as our front-end MVC JS framework.
 
