@@ -12,9 +12,8 @@ How it’s currently being done ( development ):
 
 Next steps:
 
-1.  Host dependencies locally ( loaded by embed.js ) ( Assets included at bottom of page ).
-
-1.  
+1.  Host embed.js assets locally ( Assets included at bottom of page ).
+1.  Host iframe'd assets locally ( Assets included at bottom of page ).
 
 Questions: 
 
