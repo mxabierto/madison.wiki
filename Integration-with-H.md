@@ -7,6 +7,7 @@ How it’s currently being done ( development ):
   * You can take a look at the API description at localhost:5000/api ( or api.hypothes.is )
 
 - Embed.js loads js/css assets including Angular app and guest.js
+	- Embed.js checks for window.annotator and loads the assets if not found
 	- guest.js builds annotator-frame and adds iframe’d app
 
 Next steps:
