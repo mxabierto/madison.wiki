@@ -28,3 +28,14 @@ We will soon be integrating [AngularJS](http://angularjs.org/) as well as our fr
 ## 3rd-Party Integrations
 
 Madison is being integrated with [Hypothes.is](http://hypothes.is/) to use it's annotation system.  We are working very closely with their team as one of the first test cases of Hypothes.is.
+
+## Project Layout
+```
+* public/ # The web root and public files directory
+* bootstrap/ # Laravel bootstrap files ( Do not edit )
+* app/ # Madison application files
+* vendor/ # 3rd-party libraries loaded via Composer
+* server.php # Laravel server file ( Do not edit )
+* phpunit.xml # PHPUnit testing configuration ( not currently used )
+* composer.json # Composer packages configuration
+```
