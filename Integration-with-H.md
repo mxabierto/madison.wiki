@@ -10,6 +10,7 @@ How it’s currently being done:
 	- guest.js builds annotator-frame and adds iframe’d app
 
 Next steps:
+
 1.  How exactly is annotator-frame built?  Is this an annotator call or is this HTML built and injected?
 
 2.  Assuming I load the necessary assets, can I change the `<body ng-app=”h”>` tag at localhost:5000 to a `<div ng-app=”h”>` tag and copy the HTML into a local template?
