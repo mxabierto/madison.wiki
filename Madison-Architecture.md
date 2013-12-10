@@ -31,11 +31,11 @@ Madison is being integrated with [Hypothes.is](http://hypothes.is/) to use it's 
 
 ## Project Layout
 ```
-* public/ # The web root and public files directory
-* bootstrap/ # Laravel bootstrap files ( Do not edit )
-* app/ # Madison application files
-* vendor/ # 3rd-party libraries loaded via Composer
-* server.php # Laravel server file ( Do not edit )
-* phpunit.xml # PHPUnit testing configuration ( not currently used )
-* composer.json # Composer packages configuration
+* public/ // The web root and public files directory
+* bootstrap/ // Laravel bootstrap files ( Do not edit )
+* app/ // Madison application files
+* vendor/ // 3rd-party libraries loaded via Composer
+* server.php // Laravel server file ( Do not edit )
+* phpunit.xml // PHPUnit testing configuration ( not currently used )
+* composer.json // Composer packages configuration
 ```
