@@ -1,3 +1,6 @@
+__EDIT:__
+Per Randall's advice, we're going to start with annotator and port the H code over into annotator plugins.
+
 ## How it’s currently being done ( development ):
 
 1.  Build extension front-end code and copy files to Madison assets directory
