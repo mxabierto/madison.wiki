@@ -10,7 +10,7 @@ Check out the entire [Madison architecture](https://github.com/opengovfoundation
 
 ## Where we're going
 
-We need a solution that can work both technically but also for the average individual that will be drafting and collaborating on these documents.  The documents need to be stored as whole markdown files, and the annotations should be used as git commits to those files.  This allows the documents to be easily drafted, exported, and versioned to track the changes to the documents.  
+We need a solution that can work both technically but also for the average individual that will be drafting and collaborating on these documents.  The documents are now stored as whole markdown files, with rendered-html versions available for quicker loading; the annotations should be used as git commits to those files.  This allows the documents to be easily drafted, exported, and versioned to track the changes to the documents.  
 
 On the annotation side, we will be using [Hypothesis](http://hypothes.is) to facilitate feedback on the documents.  
 
