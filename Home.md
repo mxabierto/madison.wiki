@@ -6,6 +6,8 @@ Madison is a collaborative, crowd-sourced document editing platform.  It can be 
 
 Right now Madison stores documents in a mysql database that hold the top-level document information in one table, and the content ( line by line ) in another.  The document content is also in a tree structure with each line storing the id of the line that contains it ( in an outline-like structure ).  The annotations are then attached to the id of the line they target.  This makes drafting, storing, and accessing the documents very difficult and Madison cannot handle overly lengthy documents due to the many mysql queries that must be run to identify the document structure.
 
+We are in the middle of transitioning to a new document storage system.  Documents can now be edited as [standard Markdown files](http://daringfireball.net/projects/markdown/syntax), and Wysiwyg editor is available.  These files are pre-rendered as html when saved to be delivered to the browser, rather than costly parsing on each side.
+
 Check out the entire [Madison architecture](https://github.com/opengovfoundation/madison/wiki/Madison-Architecture).
 
 ## Where we're going
