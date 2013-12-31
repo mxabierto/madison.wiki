@@ -1,21 +1,26 @@
 This page describes planned Madison features.  These will be further broken down into issues / releases.
 
-_Features_
+## Milestones
 
-1. User Registration / Signup Process
-  * Sign up process is efficient, secure, and has little barriers to entry
-  * Users have granular levels of privacy
-  * Initial Signup Form Content
-    * _Required_: First Name, Last Name, Email Address, Password, Confirm Password, Agree to Terms of Use (?)
-    * _Optional_: Facebook Login, Twitter Login, Google Login, Reddit Login
-  * Option to sign up as a verified user.  Reference [closed issue](https://github.com/opengovfoundation/madison/issues/2)
-  * Complete your profile now / later?
-  * See [closed issue](https://github.com/opengovfoundation/madison/issues/1) for references to good form examples
-  * Signup Process Overview
-    * User signs up
-    * User receives activation email
-    * User taken to their profile page ( which includes progress bar and call to fill out rest of profile )
-    * User is shown first-time tutorial
-1. Verification System
-1. Notification System
-  * Reference [closed issue](https://github.com/opengovfoundation/madison/issues/3)
+* 1.4 - Add ability to add notes to documents
+  * __Status__ : Annotations API created, currently integrating Annotator, still needs authentication
+  * Annotations will be done via [Annotator](annotateit.org)
+* 1.5 - Create documents in Markdown
+  * __Status__ : Initial iteration finished.  Merged into master.
+* 1.6 - Ability to import US House spec'd XML bills
+  * This will mainly consist of converting the XML documents into Markdown
+* 1.7 - Granular user levels and document ownership
+  * Document owners need to be able to edit their own documents
+    * Each edit should be done as a git commit to easily version the document
+  * More user levels need to be added - Administrator, Editor, Owner, Staff, General, etc.
+* 1.8 - Incorporate user annotations into the body of the documents
+* 1.9 - Display document history and milestone diffs
+* 2.0 - Add testing suite and polish documentation
+
+## Planned Features
+
+* Create reputation system
+  * Users will accrue points for various activities on Madison such as annotations, conversations, document incorporations
+* Add extra information on bills
+  * Sources will include Google news, third-party reviewers, etc.
+* Add printable document versions including diffs
