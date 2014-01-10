@@ -1,23 +1,12 @@
-__EDIT:__
-Per Randall's advice, we're going to start with annotator and port the H code over into annotator plugins.
+All annotations are being handled by [Annotator](http://annotateit.org).  The madison plugin for annotator can be found in /public/js/annotator-madison.js.
 
-## How it’s currently being done ( development ):
+Right now annotations work as follows:
 
-1.  Build extension front-end code and copy files to Madison assets directory
-1.  Include embed.js on the bill pages
-1.  Run H locally at localhost:5000 and ensure Elasticsearch running
-  * All annotations are stored in Elasticsearch as JSON objects
-  * You can take a look at the API description at localhost:5000/api ( or api.hypothes.is )
-
-- Embed.js loads js/css assets including Angular app and guest.js
-	- Embed.js checks for window.annotator and loads the assets if not found
-	- guest.js builds annotator-frame and adds iframe’d app
-
-* * *
-
-## Next steps:
-
-1.  Load [Annotator](http://okfnlabs.org/annotator/) on document pages (only if a user is signed in) with its Markdown, Store, Permissions, Tags, and Unsupported plugins.
-1.  Create JSON CRUD API for annotator to pass annotations to Elasticsearch via Laravel.
-1.  Ensure Elasticsearch is running when loading Madison ( can this be done via a Laravel task? )
-1.  Randall is going to start porting the front-end H code into Annotator plugins so that we can use it as such.
+* Anonymous users can view but not edit / create annotations
+* Logged in users can create / edit / delete their own annotations and view everyone else's 
+  * The user information is being set in /app/views/doc/reader/index.blade.php by an embed script that creates a `user` object globally.
+    * Annotator checks this `user` object to determine correct permissions
+    * The API checks the session to make sure the user is who they say they are
+* A logged in user will be able to upvote / downvote / flag any annotation
+* A logged in user will be able to comment directly on annotations
+  * __Thought needs to be given as to what happens if a user edits / deletes an annotation that has likes / dislikes / flags / comments.__  A case here would be if a user posts something generally acceptable, it gets a bunch of likes, and the user changes what they wrote.  __Should we disallow editing / deleting?__  
