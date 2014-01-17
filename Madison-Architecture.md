@@ -1,5 +1,5 @@
 ## Core Stack
-* PHP ( _what is minimum version?_ )
+* PHP 5.5 ( required by Markdown package )
 * MySQL
 * Linux
 * Apache ( _could we run right now with another web server like nginx?_ )
