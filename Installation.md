@@ -1,6 +1,6 @@
 Requirements:
 * Apache
-* PHP 5.5
+* PHP 5.5.*
   * Extensions:
     * Mcrypt
     * Yaml
