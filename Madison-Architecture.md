@@ -6,7 +6,7 @@
 
 ## PHP Framework
 
-Madison is build with [Laravel v.4](http://laravel.com) as the base framework.  It utilizes many of Laravel's utilities, but especiallt it's [Blade templating engine](http://laravel.com/docs/templates) and [Eloquent ORM](http://laravel.com/docs/eloquent).  
+Madison is build with [Laravel v.4.1](http://laravel.com) as the base framework.  It utilizes many of Laravel's utilities, but especiallt it's [Blade templating engine](http://laravel.com/docs/templates) and [Eloquent ORM](http://laravel.com/docs/eloquent).  
 
 Included with Laravel is [Composer](http://getcomposer.org/) that makes it very easy to add new packages.  Here is the list of external packages that Madison uses:
 
@@ -27,7 +27,7 @@ We will soon be integrating [AngularJS](http://angularjs.org/) as well as our fr
 
 ## 3rd-Party Integrations
 
-Madison is being integrated with [Hypothes.is](http://hypothes.is/) to use it's annotation system.  We are working very closely with their team as one of the first test cases of Hypothes.is.
+Madison is being integrated with [Annotator](http://annotateit.org) to use it's annotation system.
 
 ## Project Layout
 ```
@@ -40,7 +40,7 @@ Madison is being integrated with [Hypothes.is](http://hypothes.is/) to use it's 
   * vendor/ //3rd party libraries
     * bootstrap // Bootstrap from Twitter
     * jquery // jQuery libraries
-    * h // Hypothes.is front-end files
+    * annotator // Annotator libraries
   * index.php //Laravel's index file
   * config.rb // Compass configuration file
   
@@ -71,3 +71,5 @@ Madison is being integrated with [Hypothes.is](http://hypothes.is/) to use it's 
 
 * artisan // Laravel's command line utility
 ```
+
+You can view the outstanding project issues [here](https://github.com/opengovfoundation/madison/issues)
