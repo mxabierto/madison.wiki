@@ -23,7 +23,7 @@ Included with Laravel is [Composer](http://getcomposer.org/) that makes it very 
 
 Madison also uses a few front-end frameworks and tools.  We use [Compass](http://compass-style.org/) to handle our web assets, and also rely heavily on [Bootstrap](http://getbootstrap.com/) and [jQuery](http://jquery.com/). 
 
-We will soon be integrating [AngularJS](http://angularjs.org/) as well as our front-end MVC JS framework.
+The front-end is moving toward an entire AngularJS app.  Right now, only the sidebar annotations are handled with Angular.
 
 ## 3rd-Party Integrations
 
@@ -36,11 +36,13 @@ Madison is being integrated with [Annotator](http://annotateit.org) to use it's 
   * css/ //stylesheets
   * sass/ //SCSS files ( compiled to css/ directory )
   * js/ // Javascript files
+    * angular/ //Angular App
   * packages/ // ( What is this? )
   * vendor/ //3rd party libraries
-    * bootstrap // Bootstrap from Twitter
-    * jquery // jQuery libraries
-    * annotator // Annotator libraries
+    * bootstrap/ // Bootstrap from Twitter
+    * jquery/ // jQuery libraries
+    * annotator/ // Annotator libraries
+    * angular/ // AngularJS libraries
   * index.php //Laravel's index file
   * config.rb // Compass configuration file
   
@@ -48,6 +50,14 @@ Madison is being integrated with [Annotator](http://annotateit.org) to use it's 
 
 * app/ // Madison application files
   * storage/ // Caching storage directory ( must be writable by apache / webserver )
+    * cache/ //Laravel cache
+    * docs/ //Madison document files
+      * md/ //Document markdown files
+      * html/ //Document html converted files
+    * meta/ //Cache files for deployments / services
+    * views/ //Cached Laravel views
+    * logs/ //Laravel logs
+    * sessions/ //Laravel session storage
   * tests/ // Tests directory
   * start/ // Laravel start directory - not used explicitly
   * lang/ // Laravel language helpers - not used explicitly
