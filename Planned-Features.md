@@ -72,6 +72,25 @@ This page describes planned Madison features.  These will be further broken down
   * Lets users pull up another user's doc as a starting point for theirs or to just review it.
   * E.g. A user can load the version drafted by a Member of Congress, by an advocacy organization, by a company, by an issue expert, etc.
 * The Advocacy Toolkit
-  *
+  * Suite of tools that allow users and doc sponsors to build an army of support around their policy idea or doc.
+  * Toolkit features: Draft & send emails, launch and share petitions, call elected officials or others, load up and use voter files, post to social media platforms, raise $, contact press, find suggested allies ( e.g. other organizations or users working towards the same goal, or who have already started building an army ), send out text message alerts.
+* Document Views
+  * Bill view ( clean doc, no comments or changes )
+  * Review view ( doc with annotations to review and respond to, incorporate or close-off )
+  * Law view ( view the doc in-line with the sections of the law/legal code the doc seeks to modify )
+  * Changes view ( view the doc differences as it moves from an idea, to a statement of principles, to a draft, to introduced, to hearings/markups, etc. )
+  * Agreement view ( view the document areas where opposing sides/strange bedfellows agree )
+  * Hot view ( view the document with the latest changes )
+  * Controversy view ( view the document sections with the most debate, disagreement, edits/annotations, comments, action )
+* Integrations ( Data Sets & Tools )
+  * CATO's markup & wiki-fied information for US Congressional legislation
+  * Askthem.io information on contacting elected officials at all levels of government
+  * Change.org
+  * Program budget information ( e.g. what was spent on the program in question last year? )
+  * Experts database in the works from Beth Noveck at NYU
+  * Document metadata ( votes, testimony, videos, hearing webcasts, section-by-section explanations, etc. )
+  * Lobbying Spending 
+  * Campaign Contributions 
+  * Third-party ratings of elected officials or documents
 * Document Views
   * 
