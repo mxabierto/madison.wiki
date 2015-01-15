@@ -64,3 +64,11 @@ npm install
 gem install compass
 bower install
 grunt build
+
+-----
+
+Cuando web inspector dice:
+
+app.js:8 Uncaught Error: [$injector:modulerr] http://errors.angularjs.org/1.2.28/$injector/modulerr?p0=madisonApp&p1=Erro…%20%20%20at%20c%20(http%3A%2F%2F192.168.42.70%2Fbuild%2Fapp.js%3A8%3A21334)
+
+hay que hacer `bower install` y `grunt build`
