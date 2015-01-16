@@ -1,4 +1,4 @@
-La descripción del error y la solución está en opengovfoundation#486
+La descripción del error y la solución está en [opengovfoundation#486](https://github.com/opengovfoundation/madison/issues/486)
 
 En lugar del provision se puede hacer
 
