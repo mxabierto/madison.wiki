@@ -8,6 +8,12 @@ Para instalar:
 ✗ bundle install
 ```
 
+Para configurar:
+
+```
+✗ cp config/env.example.yml config/env.yml
+```
+
 Para insertar en la base de datos:
 
 ```
